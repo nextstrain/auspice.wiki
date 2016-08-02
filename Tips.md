@@ -15,7 +15,12 @@ Tips have a finite set of high-level states that determine downstream rendering:
 Tips coming into auspice through `tree.json` are expected to have attributes:
 
 1. `strain` is the primary strain name to refer to a virus.
-2. `date` in `XXXX-XX-XX` format.
-3. `region` as region key.
-4. `xvalue` as the evolution away from common ancestor. Gives an x-location to a tip.
-5. `yvalue` from post-order traversal sort of the tree. Gives a y-location to a tip.
+2. `date` in `XXXX-XX-XX` format. Used when interacting with the time slider.
+3. `xvalue` as the evolution away from common ancestor. Gives an x-location to a tip.
+4. `yvalue` from post-order traversal sort of the tree. Gives a y-location to a tip.
+5. Some possible coloring attributes (will vary between viruses):
+  1. `region`: geographic region
+  2. `ep`: number of epitope mutations
+  3. `ne`: number of non-epitope mutations
+  4. `lb`: local branching index
+  5. `cHI`: total antigenic evolution from common ancestor
