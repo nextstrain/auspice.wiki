@@ -1,0 +1,21 @@
+Tips correspond to discrete viruses / samples and appear as terminal nodes in the tree. There are also internal nodes in the tree that don't correspond to a sampled virus.
+
+## Draw states
+
+Tips have a finite set of high-level states that determine downstream rendering:
+
+1. `default` is the base tip state. Currently, it's displayed as a small colored circle.
+2. `highlight` is the selected tip state. Currently, it's colored more brightly and occurs when a corresponding legend swatch is hovered over.
+3. `background` is the deselected tip state. Perhaps it's colored as gray. Not currently used.
+4. `hidden` is the the fully off tip state. Currently, when a tip is hidden it's completely invisible, like when a tip is outside the active time window.
+5. `active` is for mouseovers and search and is a more powerful selection. Only one tip should be active at a time.
+
+## Tip data
+
+Tips coming into auspice through `tree.json` are expected to have attributes:
+
+1. `strain` is the primary strain name to refer to a virus.
+2. `date` in `XXXX-XX-XX` format.
+3. `region` as region key.
+4. `xvalue` as the evolution away from common ancestor. Gives an x-location to a tip.
+5. `yvalue` from post-order traversal sort of the tree. Gives a y-location to a tip.
