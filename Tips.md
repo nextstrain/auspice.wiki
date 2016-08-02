@@ -10,7 +10,7 @@ Tips have a finite set of high-level states that determine downstream rendering:
 4. `hidden` is the the fully off tip state. Currently, when a tip is hidden it's completely invisible, like when a tip is outside the active time window.
 5. `active` is for mouseovers and search and is a more powerful selection. Only one tip should be active at a time.
 
-## Tip data
+## Attributes
 
 Tips coming into auspice through `tree.json` are expected to have attributes:
 
